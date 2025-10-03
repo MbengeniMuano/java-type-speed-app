@@ -1,0 +1,16 @@
+# Java
+*.class
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Project
+out/
+build/
+target/
