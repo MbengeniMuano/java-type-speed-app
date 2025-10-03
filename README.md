@@ -51,3 +51,11 @@ Contributions are welcome! To contribute:
 - Submit a pull request with a clear description and rationale.
 
 Suggested contributions include more passages, new modes (e.g., countdown), enhanced statistics, accessibility improvements, or theming.
+
+## License
+
+This project is licensed under the MIT License.
+
+Copyright (c) 2025 `mbengeni muano`
+
+See the `LICENSE` file for the full text.
